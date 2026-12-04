@@ -4,7 +4,7 @@
 
 *English: [README.md](README.md)*
 
-SDSC 6018 期末项目 · 第 8 组 · Ke Liu, Zeyu Fu, Dong Wang, Kai Liu（香港城市大学 数据科学系）
+SDSC 6018 期末项目 · 第 8 组
 
 ---
 
