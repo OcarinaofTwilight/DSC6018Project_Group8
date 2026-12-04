@@ -8,7 +8,7 @@ benchmark on ISIC 2020.
 > directions, and only focal loss is repairable by a single temperature. Every number in this
 > repository is recomputable on a CPU.
 
-SDSC 6018 final project · Group 8 · Ke Liu, Zeyu Fu, Dong Wang, Kai Liu
+SDSC 6018 final project · Group 8
 (Department of Data Science, City University of Hong Kong)
 
 *读中文版：[README.zh-CN.md](README.zh-CN.md)*
